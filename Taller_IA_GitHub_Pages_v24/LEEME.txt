@@ -1,0 +1,46 @@
+IA EN LA PRÁCTICA · MAKERLAB · Versión 23
+
+Abre index.html en un navegador moderno. Conserva las carpetas assets, css, js y materiales.
+
+Publicación en GitHub Pages: sube todos los archivos y carpetas de este ZIP a la raíz del repositorio y activa Settings > Pages > Deploy from a branch > main > / (root).
+
+Estructura:
+- index.html: estructura y encabezado.
+- css/estilos.css: diseño, accesibilidad y adaptación a pantallas.
+- js/datos.js: actividades, prompts y materiales integrados.
+- js/app.js: navegación, copia y apertura de ChatGPT, apertura y descarga de materiales.
+- assets/makerlab.webp: logotipo original facilitado.
+- materiales/: copias de los 14 recursos de práctica, para acceso directo.
+
+Se conservan los 79 ejercicios y retos, los 6 itinerarios y los 13 materiales de la versión anterior y se añade el cartel de concursos de 2023 para C5. Ya no se registra el progreso.
+No se requiere registro en esta web, ni API externa. Para usar ChatGPT pueden ser necesarios Internet y una cuenta.
+
+Versión 7: al entrar en una sección, solo aparece «Copiar Prompt» en cada actividad. Tras confirmar una copia correcta, se muestra «Abrir actividad en ChatGPT» únicamente en esa actividad. Al copiar otro prompt, una instrucción adicional o un material, o al cambiar de sección, se oculta el botón anterior. Si la copia falla, no se habilita el acceso; vuelve a pulsar «Copiar Prompt» o comprueba los permisos del navegador. La apertura se limita a https://chatgpt.com/ en una pestaña nueva, sin incluir ni enviar texto. La página no puede detectar cambios externos del portapapeles.
+
+Versión 8: C2 utiliza dictado o voz y abre ChatGPT sin copiar. C3 permite copiar dos prompts con un único enlace, asociado al primero. C4 continúa en el chat previo sin enlace de apertura. C5 usa el cartel original de la Diputación (imagen PNG), conservando el material municipal ficticio para las otras actividades que lo utilizan. C6 emplea lenguaje más sencillo.
+
+Versión 9: el itinerario universitario contiene siete actividades (A1–A7); se elimina Planificar el estudio. A2 y la nueva A5 utilizan los dos PDF originales facilitados. A3 continúa en el chat anterior, sin descarga ni apertura de un nuevo chat. A6 y A7 no incluyen descargas. Los materiales académicos siguen disponibles en el catálogo y las otras actividades que los utilizan. Total: 78 actividades y retos, 14 materiales. Comprueba los permisos de redistribución de los PDF antes de publicar el repositorio.
+
+Versión 10: los materiales de práctica solo ofrecen la acción de descargar el archivo; se elimina el botón «Copiar texto» y la instrucción alternativa de copia. Se conservan las vistas previas y los botones de copia de prompts.
+
+Versión 13: se elimina el audiocuento del itinerario de creación literaria. Proyecto de una novela pasa de L8 a L7. Total: 77 actividades y retos.
+
+Versión 14: E8 se sustituye por un juego interactivo de inglés en un archivo HTML autónomo. Se mantienen 77 actividades y retos, 6 itinerarios y 18 materiales disponibles.
+
+Versión 16: se elimina el botón y la sección general Materiales. Los archivos de práctica siguen disponibles desde las actividades correspondientes.
+
+Versión 17: nueva categoría independiente «Pasatiempos» en el menú y las tarjetas de inicio/itinerarios. Diez actividades (P1–P10): sudoku, sopa de letras, siete diferencias para adultos, crucigrama, nonograma, palabra secreta, Memory, código secreto, misterio y descubrimiento de nuevos pasatiempos. Se mantienen los contenidos previos y la copia del prompt antes de habilitar ChatGPT. Los juegos se generan por los participantes; no se incluyen juegos terminados.
+
+Versión 18: se simplifican los diez prompts de Pasatiempos y sus instrucciones, sin terminología de programación.
+
+Versión 19: los diez prompts de Pasatiempos solicitan jugar directamente en ChatGPT, con descarga HTML opcional. Se actualizan las instrucciones y la descripción de la sección. La disponibilidad de la vista interactiva depende de ChatGPT.
+
+Versión 20: los diez prompts de Pasatiempos incluyen la opción «Nueva partida» para generar un reto distinto, manteniendo el juego dentro del chat y la descarga HTML opcional.
+
+Versión 21: se reemplaza Creación de contenidos por G1–G7 (Word, PDF a Excel, Word a PDF, fórmula de DNI/NIE local, imagen fotográfica, edición del salón y cartel). Se retiran las actividades de locución, presentación y aplicación de este bloque. Se incorporan los tres archivos facilitados y avisos de protección de datos, incluido el aviso de no adjuntar el Excel de G4. El PDF de G2 contiene modificaciones de un listado previo, no un listado completo. No se modifican los demás bloques. Total: 86 actividades y retos.
+
+Versión 22: se retiran los botones Avanzados y Reto final del menú y las tarjetas de inicio/itinerarios. Se conservan sus datos y el resto de contenidos.
+
+Versión 23: se eliminan A+ y Abrir ChatGPT de la cabecera general; se amplía el título IA en la práctica y el rótulo Taller práctico. Se retiran las referencias de duración indicadas de la portada y la frase sobre programación y planes de pago. Se conserva la apertura de ChatGPT desde las actividades.
+
+Versión 24: se añade el robot MakerLab en la portada, a la derecha del texto y los botones. Se conserva la imagen WebP original con transparencia; el CSS recorta únicamente el espacio transparente y adapta la composición a pantallas pequeñas.
